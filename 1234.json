@@ -1,0 +1,10 @@
+{
+  "name": "MyNFT #1234",
+  "description": "A test NFT minted on the Sepolia testnet for the Blockchain Technologies course at FH Technikum Wien.",
+  "image": "https://picsum.photos/400",
+  "attributes": [
+    { "trait_type": "Course", "value": "Blockchain Technologies" },
+    { "trait_type": "Network", "value": "Sepolia" },
+    { "trait_type": "Token ID", "value": 1234 }
+  ]
+}
